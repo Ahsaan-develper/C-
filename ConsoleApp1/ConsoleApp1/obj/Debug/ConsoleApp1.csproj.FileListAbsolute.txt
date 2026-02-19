@@ -1,0 +1,7 @@
+D:\CODING LANGUAGES\c#\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+D:\CODING LANGUAGES\c#\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+D:\CODING LANGUAGES\c#\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+D:\CODING LANGUAGES\c#\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+D:\CODING LANGUAGES\c#\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+D:\CODING LANGUAGES\c#\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+D:\CODING LANGUAGES\c#\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csprojAssemblyReference.cache

@@ -1,0 +1,7 @@
+D:\CODING LANGUAGES\c#\PAPER\PAPER\bin\Debug\PAPER.exe.config
+D:\CODING LANGUAGES\c#\PAPER\PAPER\bin\Debug\PAPER.exe
+D:\CODING LANGUAGES\c#\PAPER\PAPER\bin\Debug\PAPER.pdb
+D:\CODING LANGUAGES\c#\PAPER\PAPER\obj\Debug\PAPER.csprojAssemblyReference.cache
+D:\CODING LANGUAGES\c#\PAPER\PAPER\obj\Debug\PAPER.csproj.CoreCompileInputs.cache
+D:\CODING LANGUAGES\c#\PAPER\PAPER\obj\Debug\PAPER.exe
+D:\CODING LANGUAGES\c#\PAPER\PAPER\obj\Debug\PAPER.pdb

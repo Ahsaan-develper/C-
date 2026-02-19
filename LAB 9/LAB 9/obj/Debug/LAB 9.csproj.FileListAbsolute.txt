@@ -1,0 +1,7 @@
+D:\CODING LANGUAGES\c#\LAB 9\LAB 9\bin\Debug\LAB 9.exe.config
+D:\CODING LANGUAGES\c#\LAB 9\LAB 9\bin\Debug\LAB 9.exe
+D:\CODING LANGUAGES\c#\LAB 9\LAB 9\bin\Debug\LAB 9.pdb
+D:\CODING LANGUAGES\c#\LAB 9\LAB 9\obj\Debug\LAB 9.csprojAssemblyReference.cache
+D:\CODING LANGUAGES\c#\LAB 9\LAB 9\obj\Debug\LAB 9.csproj.CoreCompileInputs.cache
+D:\CODING LANGUAGES\c#\LAB 9\LAB 9\obj\Debug\LAB 9.exe
+D:\CODING LANGUAGES\c#\LAB 9\LAB 9\obj\Debug\LAB 9.pdb

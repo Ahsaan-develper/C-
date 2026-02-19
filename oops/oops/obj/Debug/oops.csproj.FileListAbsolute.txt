@@ -1,0 +1,7 @@
+D:\CODING LANGUAGES\c#\oops\oops\bin\Debug\oops.exe.config
+D:\CODING LANGUAGES\c#\oops\oops\bin\Debug\oops.exe
+D:\CODING LANGUAGES\c#\oops\oops\bin\Debug\oops.pdb
+D:\CODING LANGUAGES\c#\oops\oops\obj\Debug\oops.csprojAssemblyReference.cache
+D:\CODING LANGUAGES\c#\oops\oops\obj\Debug\oops.csproj.CoreCompileInputs.cache
+D:\CODING LANGUAGES\c#\oops\oops\obj\Debug\oops.exe
+D:\CODING LANGUAGES\c#\oops\oops\obj\Debug\oops.pdb

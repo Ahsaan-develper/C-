@@ -1,0 +1,20 @@
+D:\CODING LANGUAGES\c#\WindowsForms NOTEPAD\WindowsForms NOTEPAD\bin\Debug\WindowsForms NOTEPAD.exe.config
+D:\CODING LANGUAGES\c#\WindowsForms NOTEPAD\WindowsForms NOTEPAD\bin\Debug\WindowsForms NOTEPAD.exe
+D:\CODING LANGUAGES\c#\WindowsForms NOTEPAD\WindowsForms NOTEPAD\bin\Debug\WindowsForms NOTEPAD.pdb
+D:\CODING LANGUAGES\c#\WindowsForms NOTEPAD\WindowsForms NOTEPAD\obj\Debug\WindowsForms NOTEPAD.csprojAssemblyReference.cache
+D:\CODING LANGUAGES\c#\WindowsForms NOTEPAD\WindowsForms NOTEPAD\obj\Debug\WindowsForms_NOTEPAD.Form1.resources
+D:\CODING LANGUAGES\c#\WindowsForms NOTEPAD\WindowsForms NOTEPAD\obj\Debug\WindowsForms_NOTEPAD.Properties.Resources.resources
+D:\CODING LANGUAGES\c#\WindowsForms NOTEPAD\WindowsForms NOTEPAD\obj\Debug\WindowsForms NOTEPAD.csproj.GenerateResource.cache
+D:\CODING LANGUAGES\c#\WindowsForms NOTEPAD\WindowsForms NOTEPAD\obj\Debug\WindowsForms NOTEPAD.csproj.CoreCompileInputs.cache
+D:\CODING LANGUAGES\c#\WindowsForms NOTEPAD\WindowsForms NOTEPAD\obj\Debug\WindowsForms NOTEPAD.exe
+D:\CODING LANGUAGES\c#\WindowsForms NOTEPAD\WindowsForms NOTEPAD\obj\Debug\WindowsForms NOTEPAD.pdb
+D:\CODING LANGUAGES\c#\UNI WORK\WindowsForms NOTEPAD\WindowsForms NOTEPAD\bin\Debug\WindowsForms NOTEPAD.exe.config
+D:\CODING LANGUAGES\c#\UNI WORK\WindowsForms NOTEPAD\WindowsForms NOTEPAD\bin\Debug\WindowsForms NOTEPAD.exe
+D:\CODING LANGUAGES\c#\UNI WORK\WindowsForms NOTEPAD\WindowsForms NOTEPAD\bin\Debug\WindowsForms NOTEPAD.pdb
+D:\CODING LANGUAGES\c#\UNI WORK\WindowsForms NOTEPAD\WindowsForms NOTEPAD\obj\Debug\WindowsForms NOTEPAD.csproj.AssemblyReference.cache
+D:\CODING LANGUAGES\c#\UNI WORK\WindowsForms NOTEPAD\WindowsForms NOTEPAD\obj\Debug\WindowsForms_NOTEPAD.Form1.resources
+D:\CODING LANGUAGES\c#\UNI WORK\WindowsForms NOTEPAD\WindowsForms NOTEPAD\obj\Debug\WindowsForms_NOTEPAD.Properties.Resources.resources
+D:\CODING LANGUAGES\c#\UNI WORK\WindowsForms NOTEPAD\WindowsForms NOTEPAD\obj\Debug\WindowsForms NOTEPAD.csproj.GenerateResource.cache
+D:\CODING LANGUAGES\c#\UNI WORK\WindowsForms NOTEPAD\WindowsForms NOTEPAD\obj\Debug\WindowsForms NOTEPAD.csproj.CoreCompileInputs.cache
+D:\CODING LANGUAGES\c#\UNI WORK\WindowsForms NOTEPAD\WindowsForms NOTEPAD\obj\Debug\WindowsForms NOTEPAD.exe
+D:\CODING LANGUAGES\c#\UNI WORK\WindowsForms NOTEPAD\WindowsForms NOTEPAD\obj\Debug\WindowsForms NOTEPAD.pdb

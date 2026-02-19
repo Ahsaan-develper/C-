@@ -1,0 +1,7 @@
+D:\CODING LANGUAGES\c#\OPPS8\OPPS8\bin\Debug\OPPS8.exe.config
+D:\CODING LANGUAGES\c#\OPPS8\OPPS8\bin\Debug\OPPS8.exe
+D:\CODING LANGUAGES\c#\OPPS8\OPPS8\bin\Debug\OPPS8.pdb
+D:\CODING LANGUAGES\c#\OPPS8\OPPS8\obj\Debug\OPPS8.csprojAssemblyReference.cache
+D:\CODING LANGUAGES\c#\OPPS8\OPPS8\obj\Debug\OPPS8.csproj.CoreCompileInputs.cache
+D:\CODING LANGUAGES\c#\OPPS8\OPPS8\obj\Debug\OPPS8.exe
+D:\CODING LANGUAGES\c#\OPPS8\OPPS8\obj\Debug\OPPS8.pdb

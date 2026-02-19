@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="LAB_PLAN_7.BOOK">
+    <Position X="3.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAQAAAAAAAABABAIAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>BOOK.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="LAB_PLAN_7.EBOOK">
+    <Position X="5.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAEAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>EBOOK.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="LAB_PLAN_7.PRINTBOOK">
+    <Position X="3.5" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>PRINTBOOK.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="LAB_PLAN_7.RBOOK">
+    <Position X="0.75" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAgAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>RBOOK.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

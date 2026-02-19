@@ -1,0 +1,10 @@
+D:\CODING LANGUAGES\c#\Connected Layer\Connected Layer\obj\Debug\Connected Layer.csprojAssemblyReference.cache
+D:\CODING LANGUAGES\c#\Connected Layer\Connected Layer\obj\Debug\Connected_Layer.Form1.resources
+D:\CODING LANGUAGES\c#\Connected Layer\Connected Layer\obj\Debug\Connected_Layer.Properties.Resources.resources
+D:\CODING LANGUAGES\c#\Connected Layer\Connected Layer\obj\Debug\Connected Layer.csproj.GenerateResource.cache
+D:\CODING LANGUAGES\c#\Connected Layer\Connected Layer\obj\Debug\Connected Layer.csproj.CoreCompileInputs.cache
+D:\CODING LANGUAGES\c#\Connected Layer\Connected Layer\bin\Debug\Connected Layer.exe.config
+D:\CODING LANGUAGES\c#\Connected Layer\Connected Layer\bin\Debug\Connected Layer.exe
+D:\CODING LANGUAGES\c#\Connected Layer\Connected Layer\bin\Debug\Connected Layer.pdb
+D:\CODING LANGUAGES\c#\Connected Layer\Connected Layer\obj\Debug\Connected Layer.exe
+D:\CODING LANGUAGES\c#\Connected Layer\Connected Layer\obj\Debug\Connected Layer.pdb

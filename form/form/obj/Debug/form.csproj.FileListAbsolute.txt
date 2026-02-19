@@ -1,0 +1,10 @@
+D:\CODING LANGUAGES\c#\form\form\bin\Debug\form.exe.config
+D:\CODING LANGUAGES\c#\form\form\bin\Debug\form.exe
+D:\CODING LANGUAGES\c#\form\form\bin\Debug\form.pdb
+D:\CODING LANGUAGES\c#\form\form\obj\Debug\form.csprojAssemblyReference.cache
+D:\CODING LANGUAGES\c#\form\form\obj\Debug\form.Form1.resources
+D:\CODING LANGUAGES\c#\form\form\obj\Debug\form.Properties.Resources.resources
+D:\CODING LANGUAGES\c#\form\form\obj\Debug\form.csproj.GenerateResource.cache
+D:\CODING LANGUAGES\c#\form\form\obj\Debug\form.csproj.CoreCompileInputs.cache
+D:\CODING LANGUAGES\c#\form\form\obj\Debug\form.exe
+D:\CODING LANGUAGES\c#\form\form\obj\Debug\form.pdb
